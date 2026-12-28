@@ -10,10 +10,12 @@
   <br>
   <sub><sup>*</sup> Equal contribution</sub>
 </p>
+<p align="center"><b>Accepted at ICLR 2027</b></p>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.30639"><img src="https://img.shields.io/badge/Paper-arXiv-b31b1b.svg" alt="Paper"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+  <a href="https://www.lesswrong.com/posts/8qKC3JrkPXSN8cemz/good-luck-proving-a-frontier-model-has-seen-an-eval"><img src="https://img.shields.io/badge/Blog-LessWrong-5f9b65.svg" alt="LessWrong post"></a>
 </p>
 
 > Existing methods for assessing training data contamination in Large Language Models achieve high accuracy, but fundamentally rely on gray-box access, rendering them inapplicable to fully black-box environments. This limitation forces auditors to rely on full-sequence sampling or rigid heuristics, both of which incur prohibitive inference costs and struggle to isolate the underlying memorization signal. To overcome this, we propose a generation-based black-box framework that infers context-induced information gain from targeted token discrepancies. We introduce a budget-constrained auditing regime, building on the empirical observation that the membership signal is highly sparse and concentrated in a few highly informative tokens. We formalize this sparsity, 
